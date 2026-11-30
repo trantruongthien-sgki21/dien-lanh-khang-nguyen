@@ -43,42 +43,66 @@
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <span class="eyebrow"><span class="eyebrow-dot"></span> DỊCH VỤ ĐIỆN LẠNH TẠI HÀ NỘI</span>
-          <h1>Giải pháp điện lạnh <span>nhanh chóng</span> và tận tâm</h1>
+
+    <!-- BANNER ĐẦU TRANG -->
+    <section class="hero-banner" id="home">
+      <div class="container hero-banner__inner">
+
+        <div class="hero-banner__content reveal">
+          <span class="hero-banner__tag">
+            DỊCH VỤ ĐIỆN LẠNH TẠI HÀ NỘI
+          </span>
+
+          <h1>
+            ĐIỆN LẠNH<br>
+            <span>KHANG NGUYỄN</span>
+          </h1>
+
           <p>
             Chuyên sửa chữa, vệ sinh và lắp đặt điều hòa, tủ lạnh,
-            máy giặt cùng các thiết bị điện lạnh gia đình.
+            máy giặt và bình nóng lạnh. Tư vấn rõ ràng, trao đổi chi phí
+            trước khi thực hiện.
           </p>
 
-          <div class="hero-buttons">
-            <a class="btn btn-primary" href="#contact">Liên hệ tư vấn <span>→</span></a>
-            <a class="btn btn-outline" href="#services">Khám phá dịch vụ</a>
+          <div class="hero-banner__buttons">
+            <a href="#contact" class="hero-banner__btn hero-banner__btn--primary">
+              Liên hệ tư vấn →
+            </a>
+
+            <a href="#services" class="hero-banner__btn hero-banner__btn--outline">
+              Xem dịch vụ
+            </a>
           </div>
 
-          <div class="hero-points">
+          <div class="hero-banner__points">
             <span>✓ Tư vấn rõ ràng</span>
-            <span>✓ Hỗ trợ tại Hà Nội</span>
-            <span>✓ Báo giá trước khi làm</span>
+            <span>✓ Phục vụ tại Hà Nội</span>
+            <span>✓ Trao đổi chi phí trước</span>
           </div>
         </div>
 
-        <div class="hero-image-wrap reveal">
-          <img src="images/lap-dat-dieu-hoa.jpg" alt="Công việc lắp đặt điều hòa">
-          <div class="hero-card">
-            <span class="hero-card-icon">❄</span>
-            <div>
+        <div class="hero-banner__visual reveal">
+          <img
+            src="images/banner-dien-lanh.jpg"
+            alt="Người thợ và thiết bị điện lạnh"
+            fetchpriority="high"
+          >
+
+          <div class="hero-banner__caption">
+            <span class="hero-banner__caption-icon">❄</span>
+            <span>
               <strong>Điện Lạnh Khang Nguyễn</strong>
-              <small>Đồng hành cùng gia đình bạn</small>
-            </div>
+              <small>Tận tâm trong từng dịch vụ</small>
+            </span>
           </div>
-          <div class="hero-decoration"></div>
+
+          <span class="hero-banner__shape"></span>
         </div>
+
       </div>
     </section>
 
+    <!-- THÔNG TIN NỔI BẬT -->
     <section class="trust-strip">
       <div class="container trust-grid">
         <div><strong>01–03 năm</strong><span>Kinh nghiệm</span></div>
@@ -88,10 +112,13 @@
       </div>
     </section>
 
+    <!-- GIỚI THIỆU -->
     <section class="section about-section" id="about">
       <div class="container about-grid">
+
         <div class="about-photo reveal">
           <img src="images/anh-tho.jpg" alt="Chân dung người phụ trách Điện Lạnh Khang Nguyễn">
+
           <div class="photo-caption">
             <strong>Nguyễn Minh Khang</strong>
             <span>Người phụ trách dịch vụ</span>
@@ -101,10 +128,12 @@
         <div class="about-content reveal">
           <span class="section-tag">GIỚI THIỆU</span>
           <h2>Chăm sóc thiết bị gia đình bằng sự tận tâm</h2>
+
           <p>
             Điện Lạnh Khang Nguyễn cung cấp các dịch vụ sửa chữa,
             vệ sinh và lắp đặt thiết bị điện lạnh tại Hà Nội.
           </p>
+
           <p>
             Với kinh nghiệm thực tế từ 1–3 năm, chúng tôi luôn hướng
             tới việc kiểm tra cẩn thận, tư vấn dễ hiểu và trao đổi
@@ -116,13 +145,19 @@
             <div><span>✓</span> Trao đổi chi phí trước khi sửa chữa</div>
             <div><span>✓</span> Hỗ trợ nhiều thiết bị điện lạnh gia đình</div>
           </div>
-          <a href="#contact" class="text-link">Liên hệ với chúng tôi <span>→</span></a>
+
+          <a href="#contact" class="text-link">
+            Liên hệ với chúng tôi →
+          </a>
         </div>
+
       </div>
     </section>
 
+    <!-- DỊCH VỤ -->
     <section class="section services-section" id="services">
       <div class="container">
+
         <div class="section-heading reveal">
           <span class="section-tag">DỊCH VỤ CỦA CHÚNG TÔI</span>
           <h2>Giải pháp điện lạnh toàn diện</h2>
@@ -130,8 +165,11 @@
         </div>
 
         <div class="services-grid">
+
           <article class="service-card reveal">
-            <div class="service-image"><img src="images/sua-dieu-hoa.jpg" alt="Sửa chữa điều hòa" loading="lazy"></div>
+            <div class="service-image">
+              <img src="images/sua-dieu-hoa.jpg" alt="Sửa chữa điều hòa" loading="lazy">
+            </div>
             <div class="service-body">
               <span class="service-number">01</span>
               <h3>Sửa chữa điều hòa</h3>
@@ -141,7 +179,9 @@
           </article>
 
           <article class="service-card reveal">
-            <div class="service-image"><img src="images/ve-sinh-dieu-hoa.jpg" alt="Vệ sinh điều hòa" loading="lazy"></div>
+            <div class="service-image">
+              <img src="images/ve-sinh-dieu-hoa.jpg" alt="Vệ sinh điều hòa" loading="lazy">
+            </div>
             <div class="service-body">
               <span class="service-number">02</span>
               <h3>Vệ sinh điều hòa</h3>
@@ -151,7 +191,9 @@
           </article>
 
           <article class="service-card reveal">
-            <div class="service-image"><img src="images/sua-tu-lanh.jpg" alt="Sửa chữa tủ lạnh" loading="lazy"></div>
+            <div class="service-image">
+              <img src="images/sua-tu-lanh.jpg" alt="Sửa chữa tủ lạnh" loading="lazy">
+            </div>
             <div class="service-body">
               <span class="service-number">03</span>
               <h3>Sửa chữa tủ lạnh</h3>
@@ -161,7 +203,9 @@
           </article>
 
           <article class="service-card reveal">
-            <div class="service-image"><img src="images/sua-may-giat.jpg" alt="Sửa chữa máy giặt" loading="lazy"></div>
+            <div class="service-image">
+              <img src="images/sua-may-giat.jpg" alt="Sửa chữa máy giặt" loading="lazy">
+            </div>
             <div class="service-body">
               <span class="service-number">04</span>
               <h3>Sửa chữa máy giặt</h3>
@@ -184,11 +228,7 @@
 
           <article class="service-card reveal">
             <div class="service-image">
-                <img
-                    src="images/sua-binh-nong-lanh.jpg"
-                    alt="Sửa chữa bình nóng lạnh"
-                    loading="lazy"
-  >
+              <img src="images/sua-binh-nong-lanh.jpg" alt="Sửa chữa bình nóng lạnh" loading="lazy">
             </div>
             <div class="service-body">
               <span class="service-number">06</span>
@@ -197,81 +237,162 @@
               <a href="#contact">Tìm hiểu thêm →</a>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- BẢNG GIÁ -->
     <section class="section pricing-section" id="pricing">
       <div class="container">
+
         <div class="section-heading reveal">
           <span class="section-tag">CHI PHÍ DỊCH VỤ</span>
           <h2>Bảng giá tham khảo</h2>
           <p>Chi phí thực tế được trao đổi sau khi kiểm tra tình trạng thiết bị.</p>
         </div>
 
-      
-
         <div class="price-table-wrap reveal">
           <table class="price-table">
             <thead>
-              <tr><th>Dịch vụ</th><th>Giá tham khảo</th><th>Ghi chú</th></tr>
+              <tr>
+                <th>Dịch vụ</th>
+                <th>Giá tham khảo</th>
+                <th>Ghi chú</th>
+              </tr>
             </thead>
+
             <tbody>
-              <tr><td>Vệ sinh điều hòa</td><td class="price">150.000 – 250.000đ</td><td>Tùy loại máy và vị trí</td></tr>
-              <tr><td>Kiểm tra điều hòa</td><td class="price">Liên hệ báo giá</td><td>Tùy tình trạng thiết bị</td></tr>
-              <tr><td>Sửa chữa tủ lạnh</td><td class="price">Liên hệ báo giá</td><td>Tùy lỗi và linh kiện</td></tr>
-              <tr><td>Sửa chữa máy giặt</td><td class="price">Liên hệ báo giá</td><td>Tùy lỗi và dòng máy</td></tr>
-              <tr><td>Lắp đặt điều hòa</td><td class="price">Liên hệ báo giá</td><td>Tùy công suất và vật tư</td></tr>
-              <tr><td>Sửa bình nóng lạnh</td><td class="price">Liên hệ báo giá</td><td>Cần kiểm tra thực tế</td></tr>
+              <tr>
+                <td>Vệ sinh điều hòa</td>
+                <td class="price">150.000 – 250.000đ</td>
+                <td>Tùy loại máy và vị trí</td>
+              </tr>
+              <tr>
+                <td>Kiểm tra điều hòa</td>
+                <td class="price">Liên hệ báo giá</td>
+                <td>Tùy tình trạng thiết bị</td>
+              </tr>
+              <tr>
+                <td>Sửa chữa tủ lạnh</td>
+                <td class="price">Liên hệ báo giá</td>
+                <td>Tùy lỗi và linh kiện</td>
+              </tr>
+              <tr>
+                <td>Sửa chữa máy giặt</td>
+                <td class="price">Liên hệ báo giá</td>
+                <td>Tùy lỗi và dòng máy</td>
+              </tr>
+              <tr>
+                <td>Lắp đặt điều hòa</td>
+                <td class="price">Liên hệ báo giá</td>
+                <td>Tùy công suất và vật tư</td>
+              </tr>
+              <tr>
+                <td>Sửa bình nóng lạnh</td>
+                <td class="price">Liên hệ báo giá</td>
+                <td>Cần kiểm tra thực tế</td>
+              </tr>
             </tbody>
           </table>
         </div>
-        <p class="price-footnote">* Giá chưa bao gồm vật tư thay thế hoặc chi phí phát sinh nếu có. Mọi khoản phí cần được thống nhất trước khi thực hiện.</p>
+
+        <p class="price-footnote">
+          * Giá chưa bao gồm vật tư thay thế hoặc chi phí phát sinh nếu có.
+          Mọi khoản phí cần được thống nhất trước khi thực hiện.
+        </p>
+
       </div>
     </section>
 
+    <!-- LÝ DO LỰA CHỌN -->
     <section class="section why-section">
       <div class="container">
+
         <div class="section-heading reveal">
           <span class="section-tag">LÝ DO LỰA CHỌN</span>
           <h2>Điều chúng tôi luôn hướng tới</h2>
         </div>
+
         <div class="why-grid">
-          <div class="why-card reveal"><span>🔍</span><h3>Kiểm tra cẩn thận</h3><p>Tìm hiểu tình trạng thiết bị trước khi đề xuất phương án xử lý.</p></div>
-          <div class="why-card reveal"><span>💬</span><h3>Tư vấn rõ ràng</h3><p>Giải thích vấn đề và trao đổi chi phí để khách hàng nắm rõ.</p></div>
-          <div class="why-card reveal"><span>🛠️</span><h3>Chú trọng chất lượng</h3><p>Quan tâm đến sự cẩn thận trong từng công việc thực hiện.</p></div>
-          <div class="why-card reveal"><span>📍</span><h3>Phục vụ tại Hà Nội</h3><p>Tiếp nhận nhu cầu sửa chữa và lắp đặt trong khu vực Hà Nội.</p></div>
+          <div class="why-card reveal">
+            <span>🔍</span>
+            <h3>Kiểm tra cẩn thận</h3>
+            <p>Tìm hiểu tình trạng thiết bị trước khi đề xuất phương án xử lý.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>💬</span>
+            <h3>Tư vấn rõ ràng</h3>
+            <p>Giải thích vấn đề và trao đổi chi phí để khách hàng nắm rõ.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>🛠️</span>
+            <h3>Chú trọng chất lượng</h3>
+            <p>Quan tâm đến sự cẩn thận trong từng công việc thực hiện.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span>📍</span>
+            <h3>Phục vụ tại Hà Nội</h3>
+            <p>Tiếp nhận nhu cầu sửa chữa và lắp đặt trong khu vực Hà Nội.</p>
+          </div>
         </div>
+
       </div>
     </section>
 
+    <!-- LIÊN HỆ -->
     <section class="contact-section" id="contact">
       <div class="container contact-grid">
+
         <div class="contact-content reveal">
           <span class="section-tag light-tag">LIÊN HỆ</span>
           <h2>Bạn cần hỗ trợ thiết bị điện lạnh?</h2>
           <p>Hãy liên hệ để trao đổi nhu cầu và nhận tư vấn về dịch vụ phù hợp.</p>
-          <div class="contact-detail"><span>👤</span><div><small>Người phụ trách</small><strong>Nguyễn Minh Khang</strong></div></div>
-          <div class="contact-detail"><span>📍</span><div><small>Khu vực phục vụ</small><strong>Toàn khu vực Hà Nội</strong></div></div>
+
+          <div class="contact-detail">
+            <span>👤</span>
+            <div>
+              <small>Người phụ trách</small>
+              <strong>Nguyễn Minh Khang</strong>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span>📍</span>
+            <div>
+              <small>Khu vực phục vụ</small>
+              <strong>Toàn khu vực Hà Nội</strong>
+            </div>
+          </div>
+
           <div class="contact-actions">
             <a href="#contact" class="btn btn-white" id="contactCall">☎ Gọi tư vấn</a>
             <a href="#contact" class="btn btn-zalo" id="contactZalo">Chat Zalo</a>
           </div>
         </div>
+
         <div class="contact-side reveal">
           <div class="contact-side-icon">❄</div>
           <h3>Điện Lạnh Khang Nguyễn</h3>
           <p>Tận tâm – Rõ ràng – Chuyên nghiệp</p>
           <a href="#home" class="contact-back">Trở về đầu trang ↑</a>
         </div>
+
       </div>
     </section>
+
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
       <a class="footer-logo" href="#home">❄ ĐIỆN LẠNH KHANG NGUYỄN</a>
-      <p>© <span id="year"></span> Điện Lạnh Khang Nguyễn. Nội dung website được cập nhật theo thông tin thực tế.</p>
+      <p>
+        © <span id="year"></span> Điện Lạnh Khang Nguyễn.
+        Nội dung website được cập nhật theo thông tin thực tế.
+      </p>
     </div>
   </footer>
 
